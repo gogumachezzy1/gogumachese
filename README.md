@@ -5,9 +5,9 @@ Website katalog digital dan pemesanan **Sweet Chezzy Goguma** versi **100% Web S
 ## ✨ Fitur Utama
 * **Tanpa PHP & Database Server:** Data katalog, keranjang belanja, dan riwayat pesanan tersimpan secara lokal di browser (`localStorage`), dengan integrasi langsung checkout ke **WhatsApp (`0831-7374-2103`)**.
 * **Metode Pembayaran:** **QRIS** (dilengkapi gambar QRIS siap scan & tombol unduh) dan **Bayar di Tempat (COD)**.
-* **Panel Admin Terpisah (`admin/login.html`):**
-  * **Email:** `admin@ubipedia.com`
-  * **Password:** `admin123`
+* **Panel Admin (`admin/login.html`):**
+  * **Email:** `admin@pedia.com`
+  * **Password:** `admin321`
   * Mendukung tambah/edit/hapus produk (termasuk upload foto langsung di browser), kelola kategori, dan ubah status pesanan.
 
 ## 🚀 Cara Hosting Online Gratis (1 Menit)

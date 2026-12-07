@@ -9,8 +9,8 @@ const STORE_CONFIG = {
     TAGLINE: 'Pusat Olahan Ubi Ungu Alami & Berkualitas',
     EMAIL: 'info@sweetchezzygoguma.id',
     LOCATION: 'UBSI Karawang, Jawa Barat',
-    ADMIN_EMAIL: 'admin@ubipedia.com',
-    ADMIN_PASS: 'admin123',
+    ADMIN_EMAIL: 'admin@pedia.com',
+    ADMIN_PASS: 'admin321',
     ADMIN_NAME: 'Administrator Sweet Chezzy Goguma'
 };
 

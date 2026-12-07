@@ -28,8 +28,11 @@ function renderPublicLayout(activePage = '') {
                     <span class="ms-3"><i class="bi bi-truck me-1"></i> Pengiriman Cepat ke Seluruh Indonesia</span>
                 </div>
                 <div>
-                    <a href="https://api.whatsapp.com/send?phone=${STORE_CONFIG.PHONE}&text=Halo%20Admin%20Sweet%20Chezzy%20Goguma,%20saya%20butuh%20bantuan" target="_blank" class="text-white text-decoration-none">
+                    <a href="https://api.whatsapp.com/send?phone=${STORE_CONFIG.PHONE}&text=Halo%20Admin%20Sweet%20Chezzy%20Goguma,%20saya%20butuh%20bantuan" target="_blank" class="text-white text-decoration-none me-3">
                         <i class="bi bi-whatsapp me-1"></i> CS WhatsApp: ${STORE_CONFIG.PHONE_DISPLAY}
+                    </a>
+                    <a href="admin/login.html" class="text-white-50 text-decoration-none">
+                        <i class="bi bi-shield-lock me-1"></i> Admin Area
                     </a>
                 </div>
             </div>
@@ -155,6 +158,7 @@ function renderPublicLayout(activePage = '') {
                             <li class="mb-2"><a href="katalog.html"><i class="bi bi-chevron-right me-1 text-warning"></i> Semua Katalog</a></li>
                             <li class="mb-2"><a href="keranjang.html"><i class="bi bi-chevron-right me-1 text-warning"></i> Keranjang Belanja</a></li>
                             <li class="mb-2"><a href="index.html#manfaat"><i class="bi bi-chevron-right me-1 text-warning"></i> Manfaat Ubi Ungu</a></li>
+                            <li class="mb-2"><a href="admin/login.html"><i class="bi bi-chevron-right me-1 text-warning"></i> Login Admin</a></li>
                         </ul>
                     </div>
 
